@@ -1,0 +1,31 @@
+$color-bg: #0f1226;
+$color-surface: #1a1f3d;
+$color-surface-2: #232950;
+$color-text: #eef0ff;
+$color-muted: #a3a8d0;
+$color-accent: #7c8cff;
+$color-border: rgba(255, 255, 255, 0.12);
+
+// couleurs des thèmes
+$color-souvenir: #ff9ecb;
+$color-objectif: #5eead4;
+$color-humour: #fcd34d;
+$color-defi: #fb7185;
+
+$font-main: "Segoe UI", system-ui, sans-serif;
+
+$space-s: 0.5rem;
+$space-m: 1rem;
+$space-l: 1.5rem;
+$space-xl: 2.5rem;
+$radius: 1rem;
+
+$bp-tablet: 48rem;
+$bp-desktop: 64rem;
+
+// mobile first : on applique le style à partir de ce breakpoint
+@mixin from($bp) {
+  @media (min-width: $bp) {
+    @content;
+  }
+}

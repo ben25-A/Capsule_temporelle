@@ -1,0 +1,17 @@
+@use "../abstracts/variables" as *;
+
+.capsule--souvenir {
+    --theme-color: #{$color-souvenir};
+}
+
+.capsule--objectif {
+    --theme-color: #{$color-objectif};
+}
+
+.capsule--humour {
+    --theme-color: #{$color-humour};
+}
+
+.capsule--defi {
+    --theme-color: #{$color-defi};
+}

@@ -1,0 +1,50 @@
+@use "../abstracts/variables" as *;
+
+.nav_link:hover,
+.nav_link:focus-visible,
+.nav_link--active {
+  border-bottom-color: $color-accent;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid $color-accent;
+  outline-offset: 2px;
+}
+
+.button:hover,
+button:hover {
+  filter: brightness(1.15);
+}
+
+// Capsule scellée : fond rayé, "fermée"
+.capsule--sealed {
+  background: repeating-linear-gradient(
+    135deg,
+    $color-surface 0 14px,
+    #151932 14px 28px
+  );
+}
+
+// Capsule ouverte : halo de la couleur du thème
+.capsule--opened {
+  box-shadow: 0 0 24px -6px var(--theme-color);
+}
+
+// Petit effet au survol sur le mur
+.capsule:not(.capsule--detail) {
+  transition: transform 0.2s;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .capsule {
+    transition: none;
+  }
+}

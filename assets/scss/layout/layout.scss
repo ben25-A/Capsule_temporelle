@@ -1,0 +1,103 @@
+@use "../abstracts/variables" as *;
+
+// ---------- Header ----------
+.header {
+  display: flex;
+  flex-direction: column;
+  gap: $space-s;
+  padding: $space-m;
+  background: $color-surface;
+  border-bottom: 1px solid $color-border;
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $space-m;
+  }
+
+  @include from($bp-tablet) {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: $space-xl;
+  }
+}
+
+.header_logo {
+  font-size: 1.25rem;
+}
+
+.nav_link {
+  color: $color-text;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 2px solid transparent;
+}
+
+// ---------- Footer ----------
+.footer,
+.site-footer {
+  padding: $space-l $space-m;
+  text-align: center;
+  font-size: 0.875rem;
+  color: $color-muted;
+  background: $color-surface;
+}
+
+// ---------- Accueil ----------
+.hero {
+  display: grid;
+  justify-items: center;
+  gap: $space-m;
+  padding-block: $space-xl;
+  text-align: center;
+}
+
+.description {
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: $space-m $space-m $space-xl;
+}
+
+.description_title {
+  margin-bottom: $space-m;
+}
+
+// ---------- Mur ----------
+.wall__intro {
+  margin-bottom: $space-l;
+}
+
+.wall__subtitle {
+  color: $color-muted;
+}
+
+.wall__list {
+  display: grid;
+  gap: $space-l;
+
+  @include from($bp-tablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  @include from($bp-desktop) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+// ---------- Détail ----------
+.detail__back {
+  margin-bottom: $space-m;
+}
+
+.detail__state {
+  max-width: 40rem;
+  margin: 0 auto $space-xl;
+}
+
+// ---------- Formulaire ----------
+form {
+  display: grid;
+  gap: $space-s;
+  max-width: 32rem;
+  margin: $space-xl auto;
+}
