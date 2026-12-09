@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capsule_temporelle</title>
+</head>
+
+<body>
+    <header class="header">
+        <h1 calss="header_logo">Capsule_temporelle</h1>
+        <nav>
+            <a href="./index.html" class="nav_link">Acceuil</a>
+            <a href="./mur.html" class="nav_link">Mur de capsule</a>
+            <a href="./formulaire.html" class="nav_link">Création</a>
+        </nav>
+    </header>
+
+    <main class="wall">
+        <section class="wall__intro">
+            <h1 class="wall__title">Le mur des capsules</h1>
+            <p class="wall__subtitle">Certaines attendent leur date d'ouverture, d'autres ont déjà livré leur message.
+            </p>
+        </section>
+
+        <section class="wall__list">
+
+            <!-- 1. Ouverte – souvenir -->
+            <article class="capsule capsule--opened capsule--souvenir" data-theme="souvenir"
+                data-open-date="2026-08-12">
+                <header class="capsule__header">
+                    <p class="capsule__status"><span aria-hidden="true">🔓</span> Ouverte</p>
+                    <p class="capsule__theme"><span aria-hidden="true">📷</span> Souvenir</p>
+                </header>
+                <h2 class="capsule__title"><a href="capsule.html">Notre été à Biarritz</a></h2>
+                <p class="capsule__author">De <strong>Léa</strong></p>
+                <p class="capsule__recipient">Pour <strong>Maman</strong></p>
+                <p class="capsule__message">Un an déjà ! Je voulais garder la trace de ce week-end : les glaces trop
+                    grosses, le coucher de soleil sur la Grande Plage et ton fou rire quand j'ai perdu mes tongs dans
+                    l'eau. Merci pour ce moment.</p>
+                <footer class="capsule__footer">
+                    <p class="capsule__dates">Créée le <time datetime="2025-08-12">12/08/2025</time> · Ouverte le <time
+                        datetime="2026-08-12">12/08/2026</time></p>
+                </footer>
+            </article>
+
+            <!-- 2. Scellée – souvenir -->
+            <article class="capsule capsule--sealed capsule--souvenir" data-theme="souvenir"
+                data-open-date="2031-06-20">
+                <header class="capsule__header">
+                    <p class="capsule__status"><span aria-hidden="true">🔒</span> Scellée</p>
+                    <p class="capsule__theme"><span aria-hidden="true">📷</span> Souvenir</p>
+                </header>
+                <h2 class="capsule__title"><a href="capsule.html">La dernière soirée de L2</a></h2>
+                <p class="capsule__author">De <strong>Tom</strong></p>
+                <p class="capsule__recipient">Pour <strong>Sarah</strong></p>
+                <footer class="capsule__footer">
+                    <p class="capsule__countdown">Ouvre dans <strong>4 ans et 6 mois</strong></p>
+                    <p class="capsule__dates">Créée le <time datetime="2026-06-20">20/06/2026</time> · Ouverture le
+                        <time datetime="2031-06-20">20/06/2031</time></p>
+                </footer>
+            </article>
+
+            <!-- 3. Scellée – objectif -->
+            <article class="capsule capsule--sealed capsule--objectif" data-theme="objectif"
+                data-open-date="2027-04-12">
+                <header class="capsule__header">
+                    <p class="capsule__status"><span aria-hidden="true">🔒</span> Scellée</p>
+                    <p class="capsule__theme"><span aria-hidden="true">🎯</span> Objectif</p>
+                </header>
+                <h2 class="capsule__title"><a href="capsule.html">Marathon de Paris</a></h2>
+                <p class="capsule__author">De <strong>Camille</strong></p>
+                <p class="capsule__recipient">Pour <strong>Julien</strong></p>
+                <footer class="capsule__footer">
+                    <p class="capsule__countdown">Ouvre dans <strong>124 jours</strong></p>
+                    <p class="capsule__dates">Créée le <time datetime="2026-12-02">02/12/2026</time> · Ouverture le
+                        <time datetime="2027-04-12">12/04/2027</time></p>
+                </footer>
+            </article>
+
+            <!-- 4. Ouverte – humour -->
+            <article class="capsule capsule--opened capsule--humour" data-theme="humour" data-open-date="2026-11-01">
+                <header class="capsule__header">
+                    <p class="capsule__status"><span aria-hidden="true">🔓</span> Ouverte</p>
+                    <p class="capsule__theme"><span aria-hidden="true">😂</span> Humour</p>
+                </header>
+                <h2 class="capsule__title"><a href="capsule.html">Le pari du siècle</a></h2>
+                <p class="capsule__author">De <strong>Max</strong></p>
+                <p class="capsule__recipient">Pour <strong>Karim</strong></p>
+                <p class="capsule__message">Tu m'avais dit que tu tiendrais 10 mois sans commander de kebab. Je te
+                    laisse vérifier ton historique de commandes. Tu me dois un resto.</p>
+                <footer class="capsule__footer">
+                    <p class="capsule__dates">Créée le <time datetime="2026-01-01">01/01/2026</time> · Ouverte le <time
+                            datetime="2026-11-01">01/11/2026</time></p>
+                </footer>
+            </article>
+
+            <!-- 5. Scellée – humour -->
+            <article class="capsule capsule--sealed capsule--humour" data-theme="humour" data-open-date="2026-12-25">
+                <header class="capsule__header">
+                    <p class="capsule__status"><span aria-hidden="true">🔒</span> Scellée</p>
+                    <p class="capsule__theme"><span aria-hidden="true">😂</span> Humour</p>
+                </header>
+                <h2 class="capsule__title"><a href="capsule.html">Preuve que j'avais raison</a></h2>
+                <p class="capsule__author">De <strong>Inès</strong></p>
+                <p class="capsule__recipient">Pour <strong>Papa</strong></p>
+                <footer class="capsule__footer">
+                    <p class="capsule__countdown">Ouvre dans <strong>16 jours</strong></p>
+                    <p class="capsule__dates">Créée le <time datetime="2026-11-24">24/11/2026</time> · Ouverture le
+                        <time datetime="2026-12-25">25/12/2026</time></p>
+                </footer>
+            </article>
+
+            <!-- 6. Ouverte – défi -->
+            <article class="capsule capsule--opened capsule--defi" data-theme="defi" data-open-date="2026-12-01">
+                <header class="capsule__header">
+                    <p class="capsule__status"><span aria-hidden="true">🔓</span> Ouverte</p>
+                    <p class="capsule__theme"><span aria-hidden="true">🔥</span> Défi</p>
+                </header>
+                <h2 class="capsule__title"><a href="capsule.html">30 jours sans réseaux</a></h2>
+                <p class="capsule__author">De <strong>Nina</strong></p>
+                <p class="capsule__recipient">Pour <strong>Les colocs</strong></p>
+                <p class="capsule__message">Défi relevé ? Chaque personne qui a craqué avant le 30 octobre paie les
+                    croissants. Je surveille vos stats d'écran.</p>
+                <footer class="capsule__footer">
+                    <p class="capsule__dates">Créée le <time datetime="2026-10-01">01/10/2026</time> · Ouverte le <time
+                            datetime="2026-12-01">01/12/2026</time></p>
+                </footer>
+            </article>
+
+            <!-- 7. Scellée – défi -->
+            <article class="capsule capsule--sealed capsule--defi" data-theme="defi" data-open-date="2027-03-05">
+                <header class="capsule__header">
+                    <p class="capsule__status"><span aria-hidden="true">🔒</span> Scellée</p>
+                    <p class="capsule__theme"><span aria-hidden="true">🔥</span> Défi</p>
+                </header>
+                <h2 class="capsule__title"><a href="capsule.html">Cuisiner sans recette</a></h2>
+                <p class="capsule__author">De <strong>Hugo</strong></p>
+                <p class="capsule__recipient">Pour <strong>Emma</strong></p>
+                <footer class="capsule__footer">
+                    <p class="capsule__countdown">Ouvre dans <strong>86 jours</strong></p>
+                    <p class="capsule__dates">Créée le <time datetime="2026-12-05">05/12/2026</time> · Ouverture le
+                        <time datetime="2027-03-05">05/03/2027</time></p>
+                </footer>
+            </article>
+
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2024 Capsule_temporelle. Tous droits réservés.</p>
+    </footer>
+</body>
+
+</html>
