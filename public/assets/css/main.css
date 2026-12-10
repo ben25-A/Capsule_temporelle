@@ -120,6 +120,33 @@ hr {
   color: #956447;
 }
 
+.create__intro {
+  margin-bottom: 1.5rem;
+}
+
+.create__intro h1 {
+  margin-bottom: 0.5rem;
+}
+
+.create__errors {
+  max-width: 32rem;
+  margin: 0 auto 1rem;
+  padding: 1rem;
+  color: #8b2f24;
+  background: #f8e9e5;
+  border: 1px solid #d9aaa1;
+  border-radius: 0.5rem;
+}
+
+.wall__success {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  color: #285d38;
+  background: #e8f3e8;
+  border: 1px solid #b7d4bc;
+  border-radius: 0.5rem;
+}
+
 .wall__intro {
   margin-bottom: 2.5rem;
 }

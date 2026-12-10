@@ -2,6 +2,7 @@
 declare(strict_types=1);
 namespace App\Controllers;
 
+use App\Models\Capsule;
 use App\Models\CapsuleModel;
 
 class CapsuleControllers
@@ -40,6 +41,7 @@ class CapsuleControllers
             'capsules' => $capsules,
             'selectedStatus' => $status,
             'selectedTheme' => $theme,
+            'created' => ($_GET['created'] ?? '') === '1',
         ]);
     }
 
@@ -53,5 +55,70 @@ class CapsuleControllers
             return;
         }
         render('detail', ['title' => $capsule->getTitre(), 'capsule' => $capsule]);
+    }
+
+    public function create(): void
+    {
+        $themes = $this->model->findThemes();
+        $formData = [
+            'titre' => '',
+            'message' => '',
+            'auteur' => '',
+            'destinataire' => '',
+            'date_ouverture' => '',
+            'id_theme' => '',
+        ];
+        $errors = [];
+
+        if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+            foreach ($formData as $field => $default) {
+                if (isset($_POST[$field]) && is_string($_POST[$field])) {
+                    $formData[$field] = trim($_POST[$field]);
+                }
+            }
+
+            foreach (['titre', 'message', 'auteur', 'destinataire', 'date_ouverture'] as $field) {
+                if ($formData[$field] === '') {
+                    $errors[] = 'Tous les champs sont obligatoires.';
+                    break;
+                }
+            }
+
+            $dateOuverture = \DateTimeImmutable::createFromFormat('!Y-m-d', $formData['date_ouverture']);
+            if (
+                $dateOuverture === false
+                || $dateOuverture->format('Y-m-d') !== $formData['date_ouverture']
+            ) {
+                $errors[] = "La date d'ouverture n'est pas valide.";
+            }
+
+            $themeIds = array_map(static fn (array $theme): int => (int) $theme['id_theme'], $themes);
+            $idTheme = filter_var($formData['id_theme'], FILTER_VALIDATE_INT);
+            if ($idTheme === false || !in_array($idTheme, $themeIds, true)) {
+                $errors[] = 'Veuillez choisir un thème valide.';
+            }
+
+            if ($errors === []) {
+                $capsule = new Capsule();
+                $capsule->setTitre($formData['titre']);
+                $capsule->setMessage($formData['message']);
+                $capsule->setAuteur($formData['auteur']);
+                $capsule->setDateCreation((new \DateTimeImmutable())->format('Y-m-d H:i:s'));
+                $capsule->setDateOuverture($formData['date_ouverture']);
+                $capsule->setDestinataire($formData['destinataire']);
+                $capsule->setIdTheme($idTheme);
+
+                $this->model->createCapsule($capsule);
+                header('Location: index.php?url=mur&created=1');
+                exit;
+            }
+        }
+
+        render('create', [
+            'title' => 'Créer une capsule',
+            'themes' => $themes,
+            'formData' => $formData,
+            'errors' => $errors,
+        ]);
     }
 }

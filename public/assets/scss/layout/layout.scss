@@ -76,6 +76,33 @@
   color: $color-accent;
 }
 
+.create__intro {
+  margin-bottom: $space-l;
+}
+
+.create__intro h1 {
+  margin-bottom: $space-s;
+}
+
+.create__errors {
+  max-width: 32rem;
+  margin: 0 auto $space-m;
+  padding: $space-m;
+  color: #8b2f24;
+  background: #f8e9e5;
+  border: 1px solid #d9aaa1;
+  border-radius: 0.5rem;
+}
+
+.wall__success {
+  margin-bottom: $space-l;
+  padding: $space-m;
+  color: #285d38;
+  background: #e8f3e8;
+  border: 1px solid #b7d4bc;
+  border-radius: 0.5rem;
+}
+
 // ---------- Mur ----------
 .wall__intro {
   margin-bottom: $space-xl;

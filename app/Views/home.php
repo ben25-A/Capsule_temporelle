@@ -1,7 +1,7 @@
 <main class="hero">
     <img src="assets/image/Souvenirs_lettre.png"
-         alt="Illustration d'une capsule temporelle"
-         class="hero_image">
+        alt="Illustration d'une capsule temporelle"
+        class="hero_image">
     <p>TEXTE Contenu hero</p>
 </main>
 

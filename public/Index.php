@@ -19,5 +19,6 @@ match ($url) {
     'index'   => $homeController->index(),
     'mur'     => $capsuleController->wall(),
     'capsule' => $capsuleController->detail($id),
+    'creer'   => $capsuleController->create(),
     default   => $homeController->pageErreur(),
 };

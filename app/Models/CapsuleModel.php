@@ -40,6 +40,13 @@ class CapsuleModel
         return $row === false ? null : $this->hydrateCapsule($row);
     }
 
+    public function findThemes(): array
+    {
+        return $this->pdo
+            ->query('SELECT id_theme, nom_theme FROM theme ORDER BY id_theme')
+            ->fetchAll();
+    }
+
     public function createCapsule(Capsule $capsule): void
     {
         $sql = 'INSERT INTO capsule (titre, message, auteur, date_creation, date_ouverture, destinataire, id_theme)

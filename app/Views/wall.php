@@ -4,6 +4,10 @@
         <p class="wall__subtitle">Certaines attendent leur date d'ouverture, d'autres ont déjà livré leur message.</p>
     </section>
 
+    <?php if ($created): ?>
+        <p class="wall__success" role="status">Votre capsule a bien été créée.</p>
+    <?php endif; ?>
+
     <form class="wall__filters" method="get" action="index.php">
         <input type="hidden" name="url" value="mur">
         <div class="wall__filter">
