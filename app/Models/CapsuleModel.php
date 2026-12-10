@@ -70,4 +70,36 @@ class CapsuleModel
 
         return $capsule;
     }
+
+    public function isOpen(Capsule $capsule): bool
+    {
+        // une capsule s'ouvre le jour de sa date d'ouverture
+        return new \DateTimeImmutable($capsule->getDateOuverture()) <= new \DateTimeImmutable('today');
+    }
+
+    public function getTempsRestant(Capsule $capsule): string
+    {
+        $diff = (new \DateTimeImmutable('today'))->diff(new \DateTimeImmutable($capsule->getDateOuverture()));
+
+        if ($diff->y > 0) {
+            return 'dans ' . $diff->y . ($diff->y > 1 ? ' ans' : ' an');
+        }
+        if ($diff->m > 0) {
+            return 'dans ' . $diff->m . ' mois';
+        }
+        if ($diff->days === 1) {
+            return 'demain';
+        }
+        return 'dans ' . $diff->days . ' jours';
+    }
+
+    public function ThemeClass(Capsule $capsule): string
+    {
+        return match ($capsule->getNomTheme()) {
+            'Objectif' => 'objectif',
+            'Humour'   => 'humour',
+            'Défi'     => 'defi',
+            default    => 'souvenir',
+        };
+    }
 }

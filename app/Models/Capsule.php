@@ -14,6 +14,42 @@ class Capsule
     private int $idTheme;
     private string $nomTheme;
 
+    public function isOpen(): bool
+    {
+        return new \DateTimeImmutable($this->dateOuverture) <= new \DateTimeImmutable('today');
+    }
+
+    public function getTempsRestant(): string
+    {
+        $aujourdhui = new \DateTimeImmutable('today');
+        $ouverture = new \DateTimeImmutable($this->dateOuverture);
+        $diff = $aujourdhui->diff($ouverture);
+
+        if ($diff->invert === 1) {
+            return 'aujourd\'hui';
+        }
+        if ($diff->y > 0) {
+            return 'dans ' . $diff->y . ($diff->y > 1 ? ' ans' : ' an');
+        }
+        if ($diff->m > 0) {
+            return 'dans ' . $diff->m . ' mois';
+        }
+        if ($diff->days === 1) {
+            return 'demain';
+        }
+        return 'dans ' . $diff->days . ' jours';
+    }
+
+    public function getThemeClass(): string
+    {
+        return match ($this->nomTheme) {
+            'Objectif' => 'objectif',
+            'Humour' => 'humour',
+            'Défi' => 'defi',
+            default => 'souvenir',
+        };
+    }
+
     /**
      * Get the value of id
      */ 

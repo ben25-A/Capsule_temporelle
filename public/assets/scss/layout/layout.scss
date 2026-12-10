@@ -91,6 +91,36 @@
   max-width: 42rem;
 }
 
+.wall__filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: $space-m;
+  max-width: none;
+  margin: 0 0 $space-l;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.wall__filter {
+  display: grid;
+  gap: $space-s;
+  min-width: min(100%, 14rem);
+}
+
+.wall__filters button {
+  width: auto;
+  margin-bottom: 0.1rem;
+}
+
+.wall__empty {
+  margin-bottom: $space-l;
+  color: $color-muted;
+}
+
 .wall__list {
   display: grid;
   gap: $space-l;
