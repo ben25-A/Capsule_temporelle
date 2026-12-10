@@ -103,6 +103,65 @@
   border-radius: 0.5rem;
 }
 
+.hero_title {
+  font-size: 2rem;
+
+  @include from($bp-tablet) {
+    font-size: 3rem;
+  }
+}
+
+.hero_text {
+  max-width: 36rem;
+  color: $color-muted;
+}
+
+.hero_actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: $space-m;
+}
+
+.home section + section {
+  margin-top: $space-xl;
+}
+
+.section_title {
+  margin-bottom: $space-l;
+  text-align: center;
+}
+
+.steps__list {
+  display: grid;
+  gap: $space-m;
+
+  @include from($bp-tablet) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.themes__list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: $space-m;
+  list-style: none;
+
+  @include from($bp-desktop) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.cta {
+  display: grid;
+  justify-items: center;
+  gap: $space-m;
+  padding: $space-xl $space-m;
+  text-align: center;
+  background: $color-surface;
+  border-radius: $radius;
+}
+
 // ---------- Mur ----------
 .wall__intro {
   margin-bottom: $space-xl;
