@@ -1,6 +1,6 @@
 <?php
 declare(strict_types=1);
-namespace App\Models;
+namespace App\Core;
 use PDO;
 
 class Database 
@@ -36,22 +36,4 @@ class Database
     {
         return $this->connexion;
     }
-}
-
-try {
-    $db = Database::getInstance();
-    $connexion = $db->getConnexion();
-    echo "Connexion réussie à la base de données.";
-    var_dump($db);
-} catch (PDOException $e) {
-    echo "Erreur de connexion à la base de données : " . $e->getMessage();
-}
-
-try {
-    $db = Database::getInstance()->getConnexion();
-    echo "Connexion reussi";
-    echo "<hr>";
-}catch (PDOException $e){
-    echo "erreur de connexion : " . $e->getMessage();
-    echo"<hr>";
 }
