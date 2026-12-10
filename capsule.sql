@@ -1,4 +1,4 @@
--- Active: 1793880052381@@127.0.0.1@3307
+-- Active: 1775204244496@@127.0.0.1@3306@capsule_temporelle
 DROP DATABASE IF EXISTS capsule_temporelle;
 
 CREATE DATABASE capsule_temporelle CHARACTER SET utf8mb4;
@@ -41,74 +41,65 @@ INSERT INTO
         id_theme
     )
 VALUES (
-        'Mon premier jour de cours',
-        'Je ne connais encore personne et j''ai peur de ne pas suivre. Quand tu liras ce message, tu auras sûrement fait des progrès énormes.',
-        'Lina',
-        DATE_SUB(NOW(), INTERVAL 120 DAY),
-        DATE_SUB(CURDATE(), INTERVAL 30 DAY),
-        'Camille',
-        1
-    ),
-    (
-        'Es-tu devenu développeur ?',
-        'Ton objectif était de décrocher un stage en développement web. Dis-moi si tu y es arrivé.',
-        'Hugo',
-        DATE_SUB(NOW(), INTERVAL 10 DAY),
-        DATE_ADD(CURDATE(), INTERVAL 350 DAY),
-        'Kévin',
-        2
-    ),
-    (
-        'Pari sur le projet de fin d''année',
-        'Je parie que notre projet sera le meilleur de la promo. Le perdant paie les croissants.',
-        'Emma',
-        DATE_SUB(NOW(), INTERVAL 60 DAY),
-        DATE_ADD(CURDATE(), INTERVAL 45 DAY),
-        'Théo',
-        4
-    ),
-    (
-        'La blague du premier semestre',
-        'Tu te souviens du jour où le projecteur a affiché les mauvaises diapos ? On en rit encore.',
-        'Tom',
-        DATE_SUB(NOW(), INTERVAL 200 DAY),
-        DATE_SUB(CURDATE(), INTERVAL 100 DAY),
-        'Inès',
-        3
-    ),
-    (
-        'Merci pour vos cours',
-        'Vos cours m''ont donné envie de continuer dans ce métier. Merci d''avoir été patient.',
-        'Nina',
-        DATE_SUB(NOW(), INTERVAL 90 DAY),
-        DATE_SUB(CURDATE(), INTERVAL 1 DAY),
-        'Monsieur Lambert',
-        1
-    ),
-    (
-        'Ce que j''espère de toi',
-        'J''espère que tu auras réalisé ton rêve de voyager avant tes trente ans.',
-        'Yanis',
-        DATE_SUB(NOW(), INTERVAL 5 DAY),
-        DATE_ADD(CURDATE(), INTERVAL 120 DAY),
-        'Sarah',
-        2
-    ),
-    (
-        'Défi : 30 jours de code',
-        'Je te lance un défi : coder une heure par jour pendant 30 jours. As-tu tenu ?',
-        'Sara',
-        DATE_SUB(NOW(), INTERVAL 20 DAY),
-        DATE_ADD(CURDATE(), INTERVAL 10 DAY),
-        'Hugo',
-        4
-    ),
-    (
-        'Rendez-vous aujourd''hui',
-        'Cette capsule s''ouvre aujourd''hui. Bonne lecture et bonne journée !',
-        'Max',
-        DATE_SUB(NOW(), INTERVAL 50 DAY),
-        CURDATE(),
+        'Notre été à Biarritz',
+        'Un an déjà ! Je voulais garder la trace de ce week-end : les glaces trop grosses, le coucher de soleil sur la Grande Plage et ton fou rire quand j''ai perdu mes tongs dans l''eau. Merci pour ce moment.',
         'Léa',
+        '2025-08-12 00:00:00',
+        '2026-08-12',
+        'Maman',
+        1
+    ),
+    (
+        'La dernière soirée de L2',
+        '',
+        'Tom',
+        '2026-06-20 00:00:00',
+        '2031-06-20',
+        'Sarah',
+        1
+    ),
+    (
+        'Marathon de Paris',
+        '',
+        'Camille',
+        '2026-12-02 00:00:00',
+        '2027-04-12',
+        'Julien',
+        2
+    ),
+    (
+        'Le pari du siècle',
+        'Tu m''avais dit que tu tiendrais 10 mois sans commander de kebab. Je te laisse vérifier ton historique de commandes. Tu me dois un resto.',
+        'Max',
+        '2026-01-01 00:00:00',
+        '2026-11-01',
+        'Karim',
         3
+    ),
+    (
+        'Preuve que j''avais raison',
+        '',
+        'Inès',
+        '2026-11-24 00:00:00',
+        '2026-12-25',
+        'Papa',
+        3
+    ),
+    (
+        '30 jours sans réseaux',
+        'Défi relevé ? Chaque personne qui a craqué avant le 30 octobre paie les croissants. Je surveille vos stats d''écran.',
+        'Nina',
+        '2026-10-01 00:00:00',
+        '2026-12-01',
+        'Les colocs',
+        4
+    ),
+    (
+        'Cuisiner sans recette',
+        '',
+        'Hugo',
+        '2026-12-05 00:00:00',
+        '2027-03-05',
+        'Emma',
+        4
     );
