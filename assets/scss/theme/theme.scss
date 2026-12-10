@@ -2,16 +2,24 @@
 
 .capsule--souvenir {
     --theme-color: #{$color-souvenir};
+    --theme-soft: #{$color-souvenir-soft};
+    --theme-surface: #fcf4ef;
 }
 
 .capsule--objectif {
     --theme-color: #{$color-objectif};
+    --theme-soft: #{$color-objectif-soft};
+    --theme-surface: #f3f6ef;
 }
 
 .capsule--humour {
     --theme-color: #{$color-humour};
+    --theme-soft: #{$color-humour-soft};
+    --theme-surface: #fbf7eb;
 }
 
 .capsule--defi {
     --theme-color: #{$color-defi};
+    --theme-soft: #{$color-defi-soft};
+    --theme-surface: #fbf2ef;
 }

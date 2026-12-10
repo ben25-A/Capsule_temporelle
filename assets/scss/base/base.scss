@@ -23,7 +23,7 @@ main {
     width: 100%;
     max-width: 72rem;
     margin-inline: auto;
-    padding: $space-l $space-m;
+    padding: $space-xl $space-m;
 }
 
 img {
@@ -39,4 +39,12 @@ h1,
 h2,
 h3 {
     line-height: 1.2;
+    font-family: $font-display;
+}
+
+hr {
+    max-width: 72rem;
+    margin: 0 auto;
+    border: 0;
+    border-top: 1px solid $color-border;
 }

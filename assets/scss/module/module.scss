@@ -3,14 +3,17 @@
 // ---------- Capsule (carte du mur + détail) ----------
 .capsule {
     --theme-color: #{$color-accent};
+    --theme-soft: #{$color-surface-2};
+    --theme-surface: #{$color-surface};
     display: flex;
     flex-direction: column;
     gap: $space-s;
     padding: $space-l;
-    background: $color-surface;
+    background: var(--theme-surface);
     border: 1px solid $color-border;
-    border-top: 4px solid var(--theme-color);
-    border-radius: $radius;
+    border-top: 3px solid var(--theme-color);
+    border-radius: 1.1rem;
+    box-shadow: 0 8px 24px rgba(80, 57, 37, 0.06);
 }
 
 .capsule__header {
@@ -29,8 +32,8 @@
     padding: 0.15rem 0.7rem;
     border-radius: 999px;
     font-weight: 700;
-    background: var(--theme-color);
-    color: $color-bg;
+    background: var(--theme-soft);
+    color: var(--theme-color);
 }
 
 .capsule__title {
@@ -51,8 +54,8 @@
 
 .capsule__message {
     padding: $space-m;
-    background: $color-surface-2;
-    border-left: 4px solid var(--theme-color);
+    background: var(--theme-soft);
+    border-left: 3px solid var(--theme-color);
     border-radius: 0.5rem;
 }
 
@@ -102,7 +105,8 @@
 .capsule__body--locked {
     padding: $space-l;
     text-align: center;
-    border: 2px dashed var(--theme-color);
+    background: var(--theme-soft);
+    border: 1px dashed $color-border;
     border-radius: $radius;
 }
 
@@ -120,19 +124,20 @@
 button {
     display: inline-block;
     padding: 0.75rem 1.5rem;
-    border: 2px solid $color-accent;
+    border: 1px solid $color-accent;
     border-radius: 999px;
     font: inherit;
     font-weight: 700;
     text-decoration: none;
     cursor: pointer;
     background: $color-accent;
-    color: $color-bg;
+    color: $color-surface;
 }
 
 .button--secondary {
     background: transparent;
     color: $color-text;
+    border-color: $color-border;
 }
 
 // ---------- Formulaire ----------

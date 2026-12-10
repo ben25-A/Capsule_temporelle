@@ -5,9 +5,10 @@
   display: flex;
   flex-direction: column;
   gap: $space-s;
-  padding: $space-m;
+  padding: $space-m $space-l;
   background: $color-surface;
   border-bottom: 1px solid $color-border;
+  box-shadow: 0 3px 14px rgba(80, 57, 37, 0.04);
 
   nav {
     display: flex;
@@ -25,13 +26,15 @@
 
 .header_logo {
   font-size: 1.25rem;
+  color: $color-text;
 }
 
 .nav_link {
-  color: $color-text;
+  color: $color-muted;
   text-decoration: none;
   font-weight: 600;
   border-bottom: 2px solid transparent;
+  padding-block: 0.2rem;
 }
 
 // ---------- Footer ----------
@@ -41,7 +44,8 @@
   text-align: center;
   font-size: 0.875rem;
   color: $color-muted;
-  background: $color-surface;
+  background: $color-surface-2;
+  border-top: 1px solid $color-border;
 }
 
 // ---------- Accueil ----------
@@ -49,27 +53,42 @@
   display: grid;
   justify-items: center;
   gap: $space-m;
-  padding-block: $space-xl;
+  padding-block: 3rem;
   text-align: center;
+}
+
+.hero_image {
+  width: min(100%, 34rem);
+  max-height: 24rem;
+  object-fit: cover;
+  border-radius: $radius;
+  box-shadow: 0 12px 30px rgba(80, 57, 37, 0.1);
 }
 
 .description {
   max-width: 45rem;
   margin: 0 auto;
-  padding: $space-m $space-m $space-xl;
+  padding: $space-l $space-l $space-xl;
 }
 
 .description_title {
   margin-bottom: $space-m;
+  color: $color-accent;
 }
 
 // ---------- Mur ----------
 .wall__intro {
-  margin-bottom: $space-l;
+  margin-bottom: $space-xl;
+}
+
+.wall__title {
+  margin-bottom: $space-s;
+  color: $color-text;
 }
 
 .wall__subtitle {
   color: $color-muted;
+  max-width: 42rem;
 }
 
 .wall__list {
@@ -80,7 +99,7 @@
     grid-template-columns: repeat(2, 1fr);
   }
   @include from($bp-desktop) {
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
   }
 }
 
@@ -100,4 +119,9 @@ form {
   gap: $space-s;
   max-width: 32rem;
   margin: $space-xl auto;
+  padding: $space-xl;
+  background: $color-surface;
+  border: 1px solid $color-border;
+  border-radius: $radius;
+  box-shadow: 0 10px 28px rgba(80, 57, 37, 0.07);
 }

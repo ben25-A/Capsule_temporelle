@@ -1,18 +1,23 @@
-$color-bg: #0f1226;
-$color-surface: #1a1f3d;
-$color-surface-2: #232950;
-$color-text: #eef0ff;
-$color-muted: #a3a8d0;
-$color-accent: #7c8cff;
-$color-border: rgba(255, 255, 255, 0.12);
+$color-bg: #f6f1e8;
+$color-surface: #fffdf9;
+$color-surface-2: #f2eadf;
+$color-text: #40372f;
+$color-muted: #7d7165;
+$color-accent: #956447;
+$color-border: #e5dbcd;
 
-// couleurs des thèmes
-$color-souvenir: #ff9ecb;
-$color-objectif: #5eead4;
-$color-humour: #fcd34d;
-$color-defi: #fb7185;
+// Tons doux associes aux themes
+$color-souvenir: #ff0000;
+$color-souvenir-soft: #f0e3d8;
+$color-objectif: #40d10c;
+$color-objectif-soft: #e7ecdf;
+$color-humour: #d2c80e;
+$color-humour-soft: #f1e9d5;
+$color-defi: #ff7300;
+$color-defi-soft: #f1e2dc;
 
 $font-main: "Segoe UI", system-ui, sans-serif;
+$font-display: Georgia, "Times New Roman", serif;
 
 $space-s: 0.5rem;
 $space-m: 1rem;
